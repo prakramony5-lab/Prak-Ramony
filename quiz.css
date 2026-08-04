@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: white;
+}
+.sale-card {
+  width: 900px;
+  height: 550px;
+  margin: 40px auto;
+  padding: 50px;
+  position: relative;
+  overflow: hidden;
+  background:white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.yellow-circle {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  background: #f5c94a;
+  border-radius: 50%;
+  top: 45px;
+  left: 60px;
+  z-index: 1;
+}
+.content {
+  position: relative;
+  z-index: 2;
+  width: 45%;
+  text-align: center; /* Clean alignment for text over circle */
+}
+.last-chance {
+  color: #0879bd;
+  font-size: 24px;
+  font-weight: 600;
+}
+.discount {
+  font-size: 125px;
+  line-height: 0.9;
+  font-weight: 900;
+  color: #0077b9;
+  letter-spacing: -8px;
+}
+.off {
+  color: #0077b9;
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  margin-top: 12px;
+}
+.source {
+  color: #1685bd;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+.source span {
+  text-decoration: underline;
+}
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #f4ca55;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.img.right {
+  position: relative;
+  z-index: 2;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+.img.right img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+}
